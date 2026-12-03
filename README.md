@@ -8,7 +8,7 @@
 
 - **KU 캠퍼스타운 AI 글로벌 해커톤 IR 우수상** (2026.11)
 - 발표 시연용 MVP입니다. 기사·기관·서류 데이터는 모두 가상입니다.
-- 데모: https://trailcred.vercel.app/home (주소 뒤에 `?demo=1`을 붙이면 시연 조작판이 열려 인물과 단계를 고를 수 있습니다)
+- 데모: https://trailcred.vercel.app/home
 
 ## 목표
 
